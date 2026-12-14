@@ -1,0 +1,2 @@
+MovieLens 100K dataset: https://grouplens.org/datasets/movielens/100k/
+Extract u.data to Dataset/ml-100k/u.data before running.
